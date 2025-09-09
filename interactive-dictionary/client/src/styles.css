@@ -1,0 +1,23 @@
+:root{--bg: rgba(0,0,0,0.35);--panel: rgba(255,255,255,0.02);}
+*{box-sizing:border-box}
+body{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:white;}
+.app{min-height:100vh; padding:20px; background-image: url('https://i.ibb.co/t2r8F6H/open-book-bg.jpg'); background-size:cover; background-position:center; filter: none;}
+.header{display:flex; justify-content:space-between; align-items:center;}
+.title{font-size:24px; font-weight:600;}
+.history{background:rgba(0,0,0,0.45); padding:12px; border-radius:10px; width:260px;}
+.form{margin-top:18px; display:flex; gap:10px;}
+.input{flex:1; padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,0.06); background: rgba(255,255,255,0.03); color:white;}
+.btn{padding:10px 14px; border-radius:10px; background: linear-gradient(90deg,#4f46e5,#06b6d4); color:white; border:none;}
+.book{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:30px;}
+.panel{background:var(--bg); padding:20px; border-radius:18px; min-height:320px; position:relative;}
+.slide{position:absolute; inset:0; padding:20px; display:flex; flex-direction:column; align-items:center; justify-content:center;}
+.slide .lang{font-size:14px; color:rgba(255,255,255,0.8); margin-bottom:8px;}
+.slide .text{font-size:18px; text-align:center;}
+.slide-indicators{margin-top:8px; display:flex; gap:6px; justify-content:center;}
+.dot{width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,0.2); cursor:pointer;}
+.dot.active{background:white}
+.controls{position:absolute; top:50%; transform:translateY(-50%); background:rgba(255,255,255,0.04); border-radius:999px; padding:6px;}
+.controls.left{left:8px}
+.controls.right{right:8px}
+.langs{display:flex; gap:10px; overflow:auto; margin-top:12px;}
+.lang-card{min-width:140px; padding:10px; border-radius:10px; background:var(--panel);}
